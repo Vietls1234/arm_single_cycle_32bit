@@ -1,0 +1,462 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Admin/OneDrive - vnu.edu.vn/Desktop/prj_single_cycle
+vadder
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1796151822
+!i10b 1
+!s100 iZhng`ocD^S5aomg7]3S13
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I]NHN1h5AV6O69]65CjS7O0
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1796150818
+Z6 8single_cycle_arm_ch7.sv
+Z7 Fsingle_cycle_arm_ch7.sv
+!i122 0
+L0 383 6
+Z8 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z9 !s108 1796151822.000000
+Z10 !s107 single_cycle_arm_ch7.sv|
+Z11 !s90 -reportprogress|300|-sv|single_cycle_arm_ch7.sv|
+!i113 1
+o-sv
+Z12 tCvgOpt 0
+valu
+R1
+R2
+!i10b 1
+!s100 `6FP_FN64K<58[8bMz8EG1
+R3
+I396P4RX35@aB[VNLPLENR0
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 312 37
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+varm
+R1
+R2
+!i10b 1
+!s100 al;XhEL;oMh2UZQ;_1ZMm1
+R3
+IADGE;Pz>NAcO;HM<GS?VJ1
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 7 45
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vcondcheck
+R1
+R2
+!i10b 1
+!s100 m5=>One7D4lAnlUHm8_O:1
+R3
+I5CUgjT>3T`gMcV^fQ0c^z2
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 200 31
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vcondlogic
+R1
+R2
+!i10b 1
+!s100 iEk__45;f0If=@]lD?d3L2
+R3
+IKjSfnX`mi6U3c26G5Ym:=3
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 163 36
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vcontroller
+R1
+R2
+!i10b 1
+!s100 1RMW>hkzlDYk`^j?;AG;]0
+R3
+I`hVTTm_bX?Lah`ol[2GEk0
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 53 45
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vdatapath
+R1
+R2
+!i10b 1
+!s100 ]@dMBZR=z42X`C8JJG6D?0
+R3
+IV[_Y=:kXFKJdEkza[][iL2
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 232 79
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vdecoder
+R1
+R2
+!i10b 1
+!s100 7n0>f3XQ`Q9@5eZO[SHd52
+R3
+IBC]>N@7AIBblk7?V116;12
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 99 63
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vdmem
+R1
+Z13 !s110 1796151823
+!i10b 1
+!s100 Tij]1Gg6D?:Ko_NX0UJ8P2
+R3
+Ig@X>C=1EdG^GHGmJLMUX11
+R4
+S1
+R0
+w1796150511
+8dmem.sv
+Fdmem.sv
+!i122 2
+L0 3 16
+R8
+r1
+!s85 0
+31
+Z14 !s108 1796151823.000000
+!s107 dmem.sv|
+!s90 -reportprogress|300|-sv|dmem.sv|
+!i113 1
+o-sv
+R12
+vextend
+R1
+R2
+!i10b 1
+!s100 RlG^W?FR6Z_RO<1>QYnFf1
+R3
+I5_Bczo6Y]GDDibC<42?ZN3
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 368 14
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vflopenr
+R1
+R2
+!i10b 1
+!s100 eamK]W8hng4TN<g@2?RIY0
+R3
+I0kiUF4Uc4Fn>?z^M3bQ6D0
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 403 12
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vflopr
+R1
+R2
+!i10b 1
+!s100 WaPnX4K>F1jNE]m4EKU9?0
+R3
+I:1KiSbm3S1UT3MZ<ndT9k0
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 390 12
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vimem
+R1
+R13
+!i10b 1
+!s100 EU0R8iKOi68WTh`8B=F>Y1
+R3
+IMZI35U3@kXc1en2PCko=g1
+R4
+S1
+R0
+w1796142411
+8imem.sv
+Fimem.sv
+!i122 1
+L0 1 7
+R8
+r1
+!s85 0
+31
+R14
+!s107 imem.sv|
+!s90 -reportprogress|300|-sv|imem.sv|
+!i113 1
+o-sv
+R12
+vmux2
+R1
+R2
+!i10b 1
+!s100 =LKmZPXRC27M`M_:Mkcl<2
+R3
+IHZPUkPBDZ5HoXB5Pk_YbW0
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 416 7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vregfile
+R1
+R2
+!i10b 1
+!s100 oAab==3@7GmoQ7eLjz7=Q0
+R3
+IKmXc;O@Zc8C6fJaha^1cf0
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 0
+L0 350 17
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+o-sv
+R12
+vtestbench_arm_control
+R1
+DXx4 work 29 testbench_arm_control_sv_unit 0 22 mm@Kg=k3cd^nNKhkmH89T2
+R13
+R4
+r1
+!s85 0
+!i10b 1
+!s100 i6O0I0R1WEKXSEJRfYJfF0
+IjhhPbeXYdGC6OJ0]KKBYR0
+!s105 testbench_arm_control_sv_unit
+S1
+R0
+Z15 w1796151816
+Z16 8testbench_arm_control.sv
+Z17 Ftestbench_arm_control.sv
+!i122 4
+L0 343 215
+R8
+31
+R14
+!s107 testbench_arm_control.sv|
+Z18 !s90 -reportprogress|300|-sv|testbench_arm_control.sv|
+!i113 1
+o-sv
+R12
+Xtestbench_arm_control_sv_unit
+R1
+R13
+Vmm@Kg=k3cd^nNKhkmH89T2
+r1
+!s85 0
+!i10b 1
+!s100 QdU=inO4QX6O_3IaCBZXH1
+Imm@Kg=k3cd^nNKhkmH89T2
+!i103 1
+S1
+R0
+R15
+R16
+R17
+!i122 4
+L0 6 0
+R8
+31
+R14
+Z19 !s107 testbench_arm_control.sv|
+R18
+!i113 1
+o-sv
+R12
+vtop
+R1
+R13
+!i10b 1
+!s100 @S<Nf_T@L11DZGN0mldYV0
+R3
+IJg@fSIiPmN3bDfJ<hi8n_3
+R4
+S1
+R0
+w1796142529
+8top.sv
+Ftop.sv
+!i122 3
+L0 1 17
+R8
+r1
+!s85 0
+31
+R14
+!s107 top.sv|
+!s90 -reportprogress|300|-sv|top.sv|
+!i113 1
+o-sv
+R12

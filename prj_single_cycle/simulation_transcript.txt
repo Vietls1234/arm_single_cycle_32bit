@@ -1,0 +1,202 @@
+# vsim -voptargs="+acc" work.testbench_arm_control -wlf vsim.wlf -l simulation_transcript.txt 
+# Start time: 02:02:17 on Dec 02,2026
+# Loading sv_std.std
+# Loading work.testbench_arm_control_sv_unit
+# Loading work.testbench_arm_control
+# Loading work.top
+# Loading work.arm
+# Loading work.controller
+# Loading work.decoder
+# Loading work.condlogic
+# Loading work.flopenr
+# Loading work.condcheck
+# Loading work.datapath
+# Loading work.mux2
+# Loading work.flopr
+# Loading work.adder
+# Loading work.regfile
+# Loading work.extend
+# Loading work.alu
+# Loading work.imem
+# Loading work.dmem
+# ** Error: (vsim-3043) Unresolved reference to 'reset' in $root.reset.
+#    Time: 0 ps  Iteration: 0  Region: /testbench_arm_control_sv_unit File: testbench_arm_control.sv Line: 55
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 16
+do run.do
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 02:03:42 on Dec 02,2026
+# vlog -reportprogress 300 -sv single_cycle_arm_ch7.sv 
+# -- Compiling module arm
+# -- Compiling module controller
+# -- Compiling module decoder
+# -- Compiling module condlogic
+# -- Compiling module condcheck
+# -- Compiling module datapath
+# -- Compiling module alu
+# -- Compiling module regfile
+# -- Compiling module extend
+# -- Compiling module adder
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module mux2
+# 
+# Top level modules:
+# 	arm
+# End time: 02:03:42 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 02:03:43 on Dec 02,2026
+# vlog -reportprogress 300 -sv imem.sv 
+# -- Compiling module imem
+# 
+# Top level modules:
+# 	imem
+# End time: 02:03:43 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 02:03:43 on Dec 02,2026
+# vlog -reportprogress 300 -sv dmem.sv 
+# -- Compiling module dmem
+# 
+# Top level modules:
+# 	dmem
+# End time: 02:03:43 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 02:03:43 on Dec 02,2026
+# vlog -reportprogress 300 -sv top.sv 
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 02:03:43 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 02:03:43 on Dec 02,2026
+# vlog -reportprogress 300 -sv testbench_arm_control.sv 
+# -- Compiling package testbench_arm_control_sv_unit
+# -- Compiling module testbench_arm_control
+# 
+# Top level modules:
+# 	testbench_arm_control
+# End time: 02:03:43 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.testbench_arm_control -wlf vsim.wlf -l simulation_transcript.txt 
+# Start time: 02:02:17 on Dec 02,2026
+# Loading sv_std.std
+# Loading work.testbench_arm_control_sv_unit
+# Loading work.testbench_arm_control
+# Loading work.top
+# Loading work.arm
+# Loading work.controller
+# Loading work.decoder
+# Loading work.condlogic
+# Loading work.flopenr
+# Loading work.condcheck
+# Loading work.datapath
+# Loading work.mux2
+# Loading work.flopr
+# Loading work.adder
+# Loading work.regfile
+# Loading work.extend
+# Loading work.alu
+# Loading work.imem
+# Loading work.dmem
+# ======================================================================
+#  BAT DAU MO PHONG KIEM CHUNG ARM SINGLE-CYCLE PROCESSOR (7 LENH)
+# ======================================================================
+# 
+# --- [TC1] ADD & SUB TEST CASES ---
+# [PASS] TC1_ADDSUB   | PC=0x00 | Instr=0xe2801000 (ADD ) | ALURes=0x00000000 | NextPC=0x04
+# [PASS] TC1_ADDSUB   | PC=0x04 | Instr=0xe280200f (ADD ) | ALURes=0x0000000f | NextPC=0x08
+# [PASS] TC1_ADDSUB   | PC=0x08 | Instr=0xe0823002 (ADD ) | ALURes=0x0000001e | NextPC=0x0c
+# [PASS] TC1_ADDSUB   | PC=0x0c | Instr=0xe0524002 (SUBS) | ALURes=0x00000000 | NextPC=0x10
+# [PASS] TC1_ADDSUB   | PC=0x10 | Instr=0xe2505001 (SUBS) | ALURes=0xffffffff | NextPC=0x14
+# [PASS] TC1_ADDSUB   | PC=0x14 | Instr=0xe0856002 (ADD ) | ALURes=0x0000000e | NextPC=0x18
+# [PASS] TC1_ADDSUB   | PC=0x18 | Instr=0xe28070ff (ADD ) | ALURes=0x000000ff | NextPC=0x1c
+# 
+# --- [TC2] AND & OR LOGIC TEST CASES ---
+# [PASS] TC2_LOGIC    | PC=0x00 | Instr=0xe28010aa (ADD ) | ALURes=0x000000aa | NextPC=0x04
+# [PASS] TC2_LOGIC    | PC=0x04 | Instr=0xe2802055 (ADD ) | ALURes=0x00000055 | NextPC=0x08
+# [PASS] TC2_LOGIC    | PC=0x08 | Instr=0xe2803001 (ADD ) | ALURes=0x00000001 | NextPC=0x0c
+# [PASS] TC2_LOGIC    | PC=0x0c | Instr=0xe0014002 (AND ) | ALURes=0x00000000 | NextPC=0x10
+# [PASS] TC2_LOGIC    | PC=0x10 | Instr=0xe0025003 (AND ) | ALURes=0x00000001 | NextPC=0x14
+# [PASS] TC2_LOGIC    | PC=0x14 | Instr=0xe1816002 (OR  ) | ALURes=0x000000ff | NextPC=0x18
+# [PASS] TC2_LOGIC    | PC=0x18 | Instr=0xe1847000 (OR  ) | ALURes=0x00000000 | NextPC=0x1c
+# 
+# --- [TC3] LD & ST MEMORY TEST CASES ---
+# [PASS] TC3_MEM      | PC=0x00 | Instr=0xe2801000 (ADD ) | ALURes=0x00000000 | NextPC=0x04
+# [PASS] TC3_MEM      | PC=0x04 | Instr=0xe28020a5 (ADD ) | ALURes=0x000000a5 | NextPC=0x08
+# [PASS] TC3_MEM      | PC=0x08 | Instr=0xe280305a (ADD ) | ALURes=0x0000005a | NextPC=0x0c
+# [PASS] TC3_MEM      | PC=0x0c | Instr=0xe5801000 (ST  ) | ALURes=0x00000000 | NextPC=0x10
+# [PASS] TC3_MEM      | PC=0x10 | Instr=0xe5802004 (ST  ) | ALURes=0x00000004 | NextPC=0x14
+# [PASS] TC3_MEM      | PC=0x14 | Instr=0xe5803004 (ST  ) | ALURes=0x00000004 | NextPC=0x18
+# [PASS] TC3_MEM      | PC=0x18 | Instr=0xe58020fc (ST  ) | ALURes=0x000000fc | NextPC=0x1c
+# [PASS] TC3_MEM      | PC=0x1c | Instr=0xe5904000 (LD  ) | ALURes=0x00000000 | NextPC=0x20
+# [PASS] TC3_MEM      | PC=0x20 | Instr=0xe5905004 (LD  ) | ALURes=0x00000004 | NextPC=0x24
+# [PASS] TC3_MEM      | PC=0x24 | Instr=0xe59060fc (LD  ) | ALURes=0x000000fc | NextPC=0x28
+# 
+# --- [TC4] BEQ BRANCH TEST CASES (TAKEN & NOT-TAKEN) ---
+# [PASS] TC4_BEQ      | PC=0x00 | Instr=0xe2801005 (ADD ) | ALURes=0x00000005 | NextPC=0x04
+# [PASS] TC4_BEQ      | PC=0x04 | Instr=0xe2802007 (ADD ) | ALURes=0x00000007 | NextPC=0x08
+# [PASS] TC4_BEQ      | PC=0x08 | Instr=0xe0513002 (SUBS) | ALURes=0xfffffffe | NextPC=0x0c
+# [PASS] TC4_BEQ      | PC=0x0c | Instr=0x0a000001 (BEQ ) | ALURes=0x00000018 | NextPC=0x10
+# [PASS] TC4_BEQ      | PC=0x10 | Instr=0xe0514001 (SUBS) | ALURes=0x00000000 | NextPC=0x14
+# [PASS] TC4_BEQ      | PC=0x14 | Instr=0x0a000001 (BEQ ) | ALURes=0x00000020 | NextPC=0x20
+# [PASS] TC4_BEQ      | PC=0x20 | Instr=0xe2805009 (ADD ) | ALURes=0x00000009 | NextPC=0x24
+# 
+# --- [TC5] RESET & SEQUENTIAL EXECUTION ---
+# [PASS] TC5_RUN1     | PC=0x00 | Instr=0xe2801011 (ADD ) | ALURes=0x00000011 | NextPC=0x04
+# [PASS] TC5_RUN1     | PC=0x04 | Instr=0xe2802022 (ADD ) | ALURes=0x00000022 | NextPC=0x08
+#    >>> Kich hoat Reset giua chung va kiem tra trang thai khoi tao <<<
+# [PASS] PC tro ve 0x00000000 sau Reset thanh cong.
+# [PASS] TC5_RUN2     | PC=0x00 | Instr=0xe2801011 (ADD ) | ALURes=0x00000011 | NextPC=0x04
+# [PASS] TC5_RUN2     | PC=0x04 | Instr=0xe2802022 (ADD ) | ALURes=0x00000022 | NextPC=0x08
+# [PASS] TC5_RUN2     | PC=0x08 | Instr=0xe0813002 (ADD ) | ALURes=0x00000033 | NextPC=0x0c
+# 
+# --- [TC6] INTEGRATION PROGRAM (MEMFILE.DAT - DU 7 LENH) ---
+# [PASS] TC6_INTEG    | PC=0x00 | Instr=0xe280200a (ADD ) | ALURes=0x0000000a | NextPC=0x04
+# [PASS] TC6_INTEG    | PC=0x04 | Instr=0xe2803004 (ADD ) | ALURes=0x00000004 | NextPC=0x08
+# [PASS] TC6_INTEG    | PC=0x08 | Instr=0xe0821003 (ADD ) | ALURes=0x0000000e | NextPC=0x0c
+# [PASS] TC6_INTEG    | PC=0x0c | Instr=0xe0414003 (SUB ) | ALURes=0x0000000a | NextPC=0x10
+# [PASS] TC6_INTEG    | PC=0x10 | Instr=0xe0015004 (AND ) | ALURes=0x0000000a | NextPC=0x14
+# [PASS] TC6_INTEG    | PC=0x14 | Instr=0xe1856002 (OR  ) | ALURes=0x0000000a | NextPC=0x18
+# [PASS] TC6_INTEG    | PC=0x18 | Instr=0xe5806010 (ST  ) | ALURes=0x00000010 | NextPC=0x1c
+# [PASS] TC6_INTEG    | PC=0x1c | Instr=0xe5907010 (LD  ) | ALURes=0x00000010 | NextPC=0x20
+# [PASS] TC6_INTEG    | PC=0x20 | Instr=0xe0568007 (SUBS) | ALURes=0x00000000 | NextPC=0x24
+# [PASS] TC6_INTEG    | PC=0x24 | Instr=0x0a000000 (BEQ ) | ALURes=0x0000002c | NextPC=0x2c
+# [PASS] TC6_INTEG    | PC=0x2c | Instr=0xe2809001 (ADD ) | ALURes=0x00000001 | NextPC=0x30
+# 
+# ======================================================================
+#  KET QUA KIEM CHUNG CUOI CUNG (FINAL VERIFICATION REPORT)
+# ======================================================================
+#  Tong so buoc kiem tra : 48
+#  PASS                  : 48
+#  FAIL                  : 0
+# ----------------------------------------------------------------------
+#  COVERAGE SUMMARY (THEO PHAN III.4 DE BAI)
+# ----------------------------------------------------------------------
+#  1. Instruction Coverage : 7/7 (100.0%) [ADD=1 SUB=1 AND=1 OR=1 LD=1 ST=1 BEQ=1]
+#  2. Branch Coverage      : 2/2 (100.0%) [TAKEN=1 NOT_TAKEN=1]
+#  3. Memory Coverage      : 5/5 (100.0%) [ADDR0=1 MID=1 HIGH=1 DATA0=1 DATA!=0=1]
+#  4. Operand Coverage     : 4/4 (100.0%) [ZERO=1 EQUAL=1 DIFF=1 PATTERN=1]
+#  5. Integration Coverage : 1/1 (100.0%)
+#  => TOTAL FUNCTIONAL COVERAGE: 19/19 (100.00%)
+# ======================================================================
+#  KET LUAN: ALL TESTS PASSED (100% KHOP REFERENCE MODEL)!
+# ======================================================================
+# 
+# ** Note: $finish    : testbench_arm_control.sv(555)
+#    Time: 536 ns  Iteration: 0  Instance: /testbench_arm_control
+# 1
+# Break in Module testbench_arm_control at testbench_arm_control.sv line 555
+# 0 ps
+# 562800 ps
+# End time: 02:06:40 on Dec 02,2026, Elapsed time: 0:04:23
+# Errors: 1, Warnings: 0
